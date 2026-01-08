@@ -1,0 +1,5 @@
+<i class="fa-brands fa-instagram" style="color: #939393;"></i>
+
+<i class="fa-brands fa-x-twitter" style="color: #939393;"></i>
+
+<i class="fa-brands fa-facebook-f" style="color: #939393;"></i>

@@ -1,0 +1,451 @@
+:root {
+  --black: #040416;
+  --orange: #f24100;
+  --footer: #222222;
+  --footer-txt: #939393;
+  --gray-btn: #afb1b6;
+}
+
+html,
+h1,
+h3,
+p {
+  font-family: now;
+  margin: 0;
+  padding: 0;
+}
+
+a:hover{
+    transform: scale(1.05);
+}
+
+a:active{
+    transform: scale(0.9);
+}
+
+nav {
+  background-color: var(--black);
+  padding: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  list-style: none;
+  display: none;
+  gap: 2em;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+    color: rgb(150, 150, 150);
+}
+
+
+.nav-links .download-btn {
+  background-color: var(--orange);
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-weight: 500;
+  color: black;
+}
+
+.nav-links .download-btn:hover {
+    color: black;
+    background-color: #b83708;
+}
+
+.header-home {
+  background-image: url(../img/b.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+
+.header-home h1 {
+  color: var(--orange);
+  font-size: 5.4vw;
+  text-align: center;
+  padding: 5px 0;
+}
+
+#download {
+  margin: 60px 0px;
+}
+
+#download h2 {
+  font-family: bionix;
+  font-size: 1.7em;
+  text-align: center;
+}
+
+#download a {
+  text-decoration: none;
+  color: black;
+  background-color: var(--orange);
+  border-radius: 100px;
+  padding: 8px 15px;
+  font-size: 1.1em;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.app img {
+  width: 9vw;
+  background-color: var(--black);
+  border-radius: 10px;
+  padding: 2%;
+}
+
+.info {
+  background-color: var(--black);
+  color: white;
+  padding: 2em 2em 4em 2em;
+}
+
+.info p {
+    max-width: 70vw;
+}
+
+.info h2 {
+  color: var(--orange);
+  font-size: 2em;
+}
+
+.main-footer {
+  background-color: var(--footer);
+  padding: 2em;
+}
+
+.main-footer h3 {
+  color: var(--footer-txt);
+  padding-bottom: 5px;
+}
+
+.main-footer p {
+  color: white;
+  padding-bottom: 1.1em;
+}
+
+.social-media {
+  margin-bottom: 40px;
+  padding-right: 5px;
+}
+
+.social-media i {
+  padding-right: 10px;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.footer-bottom h3 {
+  padding: 0;
+}
+
+.footer-bottom img {
+  width: 2em;
+}
+
+.burger-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #1f1f1f;
+  padding: 2em;
+  display: none;
+  z-index: 1000;
+}
+
+#burger:hover {
+    transform: scale(1.1);
+}
+
+#close:hover {
+    transform: scale(1.1);
+}
+
+.burger-menu a {
+  text-decoration: none;
+  color: white;
+}
+
+.burger-menu a:hover {
+    color: rgb(160, 160, 160);
+}
+
+.burger-menu ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 3em;
+}
+
+.burger-menu li {
+  color: white;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+
+.close {
+  position: absolute;
+  top: 0px;
+  right: 62px;
+  width: 70px;
+  height: auto;
+  cursor: pointer;
+}
+
+#burger {
+  cursor: pointer;
+}
+
+.header-sub {
+  margin: 20px;
+}
+
+.header-sub h1 {
+  font-family: bionix;
+  font-size: 2.2em;
+  text-align: center;
+}
+
+.sub-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  margin-bottom: 2em;
+}
+
+.sub-cards div {
+  background-color: var(--black);
+  padding: 1em;
+  margin: 1em;
+  border-radius: 15px;
+}
+
+.sub-cards li {
+  margin-left: 15px;
+  margin-top: 8px;
+}
+
+.sub-cards div a {
+  display: inline-block;
+  background-color: var(--orange);
+  color: white;
+  text-decoration: none;
+  padding: 5px 15px;
+  border-radius: 100px;
+}
+
+#line {
+  margin: 10px 0;
+  padding: 0;
+  height: 2px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.card-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.body-account {
+  background-color: var(--black);
+  color: white;
+}
+
+.sign-up {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sign-up h1 {
+  font-family: bionix;
+  text-align: center;
+  margin-top: 2.5em;
+}
+
+.sign-username {
+  margin: 2em 2em 1em 2em;
+  padding: 8px;
+  border: 1px solid var(--gray-btn);
+  border-radius: 10px;
+  width: 50vw;
+}
+
+.sign-password {
+  margin: 0 2em 0.8em 2em;
+  padding: 8px;
+  border: 1px solid var(--gray-btn);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50vw;
+}
+
+.username {
+  font-size: 10px;
+  color: var(--gray-btn);
+}
+
+.password {
+  font-size: 10px;
+  color: var(--gray-btn);
+}
+
+.input {
+  color: #61646b;
+}
+
+.login {
+  font-size: 0.7em;
+  text-align: center;
+  font-weight: 300;
+}
+
+.highlight {
+  color: rgb(0, 85, 255);
+}
+
+.sign-up a {
+  text-decoration: none;
+  color: black;
+  background-color: var(--orange);
+  border-radius: 100px;
+  padding: 0.5em 0.8em;
+  display: inline-block;
+  margin-top: 2em;
+}
+
+.login-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.quick-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.quick-login img {
+  width: 2.2em;
+}
+
+.quick-login div {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 60vw;
+  background-color: white;
+  padding: 0.5em 0.8em;
+  margin: 1em;
+  color: black;
+  border-radius: 100px;
+}
+
+.signup-image { display: none; }
+
+@media (min-width: 680px) {
+  html {
+    font-size: 18px;
+  }
+
+  #burger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  nav img {
+    width: 50px;
+    height: auto;
+  }
+
+  .app img {
+    width: 7vw;
+    border-radius: 15px;
+  }
+
+  .quick-login div {
+    width: 50vw;
+  }
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 20px;
+  }
+
+  .app img {
+    width: 5vw;
+  }
+
+  .header-home {
+    height: 85vh;
+  }
+
+  .sub-cards {
+    flex-direction: row;
+  }
+  .quick-login div {
+    width: 30vw;
+  }
+  .signup-wrap {
+    display: flex;
+    overflow: hidden;
+  }
+
+  .signup-image {
+    flex: 1.2;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .signup-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .signup-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2em;
+  }
+}
