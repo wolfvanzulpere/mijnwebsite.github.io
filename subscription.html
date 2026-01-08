@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <title>Subscription</title>
+  </head>
+  <body>
+       <nav>
+      <a href="index.html" class="nav-logo"><img src="img/logo wit.svg" alt="Logo" /></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="account.html">Account</a></li>
+        <li><a href="subscription.html">Subscription</a></li>
+        <li><a href="#" class="download-btn">Download</a></li>
+      </ul>
+      <img id="burger" src="img/burger wit.svg" alt="Menu" />
+    </nav>
+     <div class="burger-menu" id="menu">
+      <img src="img/close.svg" alt="Close menu" class="close" id="close" />
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="account.html">Account</a></li>
+        <li><a href="subscription.html">Subscription</a></li>
+        <li><a href="#">Sign out</a></li>
+      </ul>
+    </div>
+    <header class="header-sub">
+      <h1>Subscriptions</h1>
+    </header>
+    <main>
+      <section class="sub-cards">
+        <div class="card1">
+          <h3>1 month premium.</h3>
+          <p>€10 monthly</p>
+          <div id="line"></div>
+          <li>Ad-free playlists with instant track ID.</li>
+          <li>Expert video guides for smarter training.</li>
+          <div class="card-cta">
+            <a href="#">Go Premium!</a>
+          </div>
+        </div>
+        <div class="card2">
+          <h3>3 months premium.</h3>
+          <p>€10 monthly</p>
+          <div id="line"></div>
+          <li>Ad-free playlists with instant track ID.</li>
+          <li>Expert video guides for smarter training.</li>
+          <div class="card-cta">
+            <a href="#">Go Premium!</a>
+          </div>
+        </div>
+        <div class="card3">
+          <h3>1 year premium.</h3>
+          <p>€100 yearly</p>
+          <div id="line"></div>
+          <li>Ad-free playlists with instant track ID.</li>
+          <li>Expert video guides for smarter training.</li>
+          <div class="card-cta">
+            <a href="#">Go Premium!</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer">
+      <h3>CONTACT</h3>
+      <p>potenco@gmail.com</p>
+      <h3>SOCIALS</h3>
+      <div class="social-media">
+        <i
+          class="fa-brands fa-instagram instagram-icon"
+          style="color: #939393; font-size: 32px"
+        ></i>
+        <i
+          class="fa-brands fa-x-twitter x-icon"
+          style="color: #939393; font-size: 32px"
+        ></i>
+        <i
+          class="fa-brands fa-facebook-f facebook-icon"
+          style="color: #939393; font-size: 32px"
+        ></i>
+      </div>
+      <div class="footer-bottom">
+        <img src="img/logo grijs.svg" alt="" />
+        <h3>©2026</h3>
+      </div>
+    </footer>
+  </body>
+  <script>
+    const burger = document.getElementById("burger");
+    const menu = document.getElementById("menu");
+    const close = document.getElementById("close");
+
+    burger.addEventListener("click", () => {
+      menu.style.display = "block";
+    });
+
+    close.addEventListener("click", () => {
+      menu.style.display = "none";
+    });
+  </script>
+</html>

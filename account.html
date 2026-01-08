@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Account</title>
+  </head>
+  <body class="body-account">
+    <nav>
+      <a href="index.html" class="nav-logo"
+        ><img src="img/logo wit.svg" alt="Logo"
+      /></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="account.html">Account</a></li>
+        <li><a href="subscription.html">Subscription</a></li>
+        <li><a href="#" class="download-btn">Download</a></li>
+      </ul>
+      <img id="burger" src="img/burger wit.svg" alt="Menu" />
+    </nav>
+    <div class="burger-menu" id="menu">
+      <img src="img/close.svg" alt="Close menu" class="close" id="close" />
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="account.html">Account</a></li>
+        <li><a href="subscription.html">Subscription</a></li>
+        <li><a href="#">Sign out</a></li>
+      </ul>
+    </div>
+    <main>
+      <div class="signup-wrap">
+        <section class="signup-image">
+          <img src="img/lift.jpg" alt="Workout image" />
+        </section>
+
+        <div class="signup-forum">
+          <section class="sign-up">
+            <h1>Sign up</h1>
+            <div class="sign-username">
+              <p class="username">Username</p>
+              <p class="input">Input text</p>
+            </div>
+            <div class="sign-password">
+              <div>
+                <p class="password">Password</p>
+                <p class="input">Input text</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-eye" style="color: #afb1b6"></i>
+              </div>
+            </div>
+            <div class="login">
+              <p>
+                Already have an account? <span class="highlight"> log in.</span>
+              </p>
+            </div>
+            <div class="login-cta">
+              <a href="#">continue</a>
+            </div>
+          </section>
+          <section class="quick-login">
+            <div>
+              <img src="img/google kleur.svg" alt="" />
+              <p>sign up with google</p>
+            </div>
+            <p>or</p>
+            <div>
+              <img src="img/facebook kleur.svg" alt="" />
+              <p>sign up with facebook</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script>
+    const burger = document.getElementById("burger");
+    const menu = document.getElementById("menu");
+    const close = document.getElementById("close");
+
+    burger.addEventListener("click", () => {
+      menu.style.display = "block";
+    });
+
+    close.addEventListener("click", () => {
+      menu.style.display = "none";
+    });
+  </script>
+</html>
